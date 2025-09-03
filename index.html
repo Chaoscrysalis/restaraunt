@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodhub</title>
+
+  <!--
+    - custom css link 
+  -->
+  <link rel="stylesheet" href="./assets/css/foodhub.css">
+  <link rel="stylesheet" href="./assets/css/media_query.css">
+
+  <!--
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Monoton&family=Rubik:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Added smooth scrolling CSS -->
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <!--
+    - main container
+  -->
+
+  <div class="container">
+
+    <!--
+      - #HEADER
+    -->
+
+    <header>
+
+      <nav class="navbar">
+
+        <div class="navbar-wrapper">
+
+          <a href="#">
+            <img src="./assets/images/logo.svg" alt="logo" width="130">
+          </a>
+
+          <ul class="navbar-nav">
+
+            <li>
+              <a href="#home" class="nav-link">Home</a>
+            </li>
+
+            <li>
+              <a href="#about" class="nav-link">About</a>
+            </li>
+
+            <li>
+              <a href="#services" class="nav-link">Services</a>
+            </li>
+
+            <li>
+              <a href="#menu" class="nav-link">Our Menu</a>
+            </li>
+
+            <li>
+              <a href="#testimonials" class="nav-link">Testimonials</a>
+            </li>
+
+          </ul>
+
+          <div class="navbar-btn-group">
+
+            <button class="shopping-cart-btn">
+              <img src="./assets/images/cart.svg" alt="shopping cart icon" width="18">
+              <span class="count">5</span>
+            </button>
+
+            <button class="menu-toggle-btn">
+              <span class="line one"></span>
+              <span class="line two"></span>
+              <span class="line three"></span>
+            </button>
+
+          </div>
+
+        </div>
+
+      </nav>
+
+   <div class="cart-box">
+
+        <ul class="cart-box-ul">
+
+          <h4 class="cart-h4">Your order.</h4>
+
+          <li>
+            <a href="#" class="cart-item">
+              <div class="img-box">
+                <img src="./assets/images/menu1.jpg" alt="product image" class="product-img" width="50" height="50"
+                  loading="lazy">
+              </div>
+
+              <h5 class="product-name">Cappuchino</h5>
+              <p class="product-price">
+                <span class="small">$</span>11
+              </p>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="cart-item">
+              <div class="img-box">
+                <img src="./assets/images/menu2.jpg" alt="product image" class="product-img" width="50" height="50"
+                  loading="lazy">
+              </div>
+
+              <h5 class="product-name">Honey Fried Goat Cheese</h5>
+              <p class="product-price">
+                <span class="small">$</span>14
+              </p>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="cart-item">
+              <div class="img-box">
+                <img src="./assets/images/menu3.jpg" alt="product image" class="product-img" width="50" height="50"
+                  loading="lazy">
+              </div>
+
+              <h5 class="product-name">Crispy Fish Fillet</h5>
+              <p class="product-price">
+                <span class="small">$</span>6
+              </p>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="cart-item">
+              <div class="img-box">
+                <img src="./assets/images/menu4.jpg" alt="product image" class="product-img" width="50" height="50"
+                  loading="lazy">
+              </div>
+
+              <h5 class="product-name">Mediterranean Bowl</h5>
+              <p class="product-price">
+                <span class="small">$</span>11
+              </p>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="cart-item">
+              <div class="img-box">
+                <img src="./assets/images/menu5.jpg" alt="product image" class="product-img" width="50" height="50"
+                  loading="lazy">
+              </div>
+
+              <h5 class="product-name">Sea Bream Carpaccio</h5>
+              <p class="product-price">
+                <span class="small">$</span>19
+              </p>
+            </a>
+          </li>
+
+        </ul>
+
+        <div class="cart-btn-group">
+          <button class="btn btn-secondary">View order</button>
+          <button class="btn btn-primary">Checkout</button>
+        </div>
+
+      </div>
+
+    </header>
+
+    <main>
+
+      <!--
+        - #HOME SECTION
+      -->
+
+      <section class="home" id="home">
+
+        <div class="home-left">
+
+          <p class="home-subtext">Hi, new friend!</p>
+
+          <h1 class="main-heading">We do not just cook, we create your emotions!</h1>
+
+          <p class="home-text">
+            Experience culinary artistry where every dish tells a story and every bite creates lasting memories.
+          </p>
+
+          <div class="btn-group">
+
+            <button class="btn btn-primary btn-icon">
+              <img src="./assets/images/menu.svg" alt="menu icon">
+              Our menu
+            </button>
+
+            <button class="btn btn-secondary btn-icon">
+              <img src="./assets/images/arrow.svg" alt="menu icon">
+              About us
+            </button>
+
+          </div>
+
+        </div>
+
+        <div class="home-right">
+
+          <img src="./assets/images/food1.png" alt="food image" class="food-img food-1" width="200" loading="lazy">
+          <img src="./assets/images/food2.png" alt="food image" class="food-img food-2" width="200" loading="lazy">
+          <img src="./assets/images/food3.png" alt="food image" class="food-img food-3" width="200" loading="lazy">
+
+          <img src="./assets/images/dialog-1.svg" alt="dialog" class="dialog dialog-1" width="230">
+          <img src="./assets/images/dialog-2.svg" alt="dialog" class="dialog dialog-2" width="230">
+
+          <img src="./assets/images/circle.svg" alt="circle shape" class="shape shape-1" width="25">
+          <img src="./assets/images/circle.svg" alt="circle shape" class="shape shape-2" width="15">
+          <img src="./assets/images/circle.svg" alt="circle shape" class="shape shape-3" width="30">
+          <img src="./assets/images/ring.svg" alt="ring shape" class="shape shape-4" width="60">
+          <img src="./assets/images/ring.svg" alt="ring shape" class="shape shape-5" width="40">
+
+        </div>
+
+      </section>
+
+      <!--
+        - #ABOUT SECTION
+      -->
+
+      <section class="about" id="about">
+
+        <div class="about-left">
+
+          <div class="img-box">
+            <img src="./assets/images/about-image.jpg" alt="about image" class="about-img" width="250">
+          </div>
+
+          <div class="abs-content-box">
+            <div class="dotted-border">
+              <p class="number-lg">17</p>
+              <p class="text-md">Years <br> Experiense</p>
+            </div>
+          </div>
+
+          <img src="./assets/images/circle.svg" alt="circle shape" class="shape shape-6" width="20">
+          <img src="./assets/images/circle.svg" alt="circle shape" class="shape shape-7" width="30">
+          <img src="./assets/images/ring.svg" alt="ring shape" class="shape shape-8" width="35">
+          <img src="./assets/images/ring.svg" alt="ring shape" class="shape shape-9" width="80">
+
+        </div>
+
+        <div class="about-right">
+
+          <h2 class="section-title">We are doing more than
+            you expect</h2>
+
+       
+          <p class="section-text">
+            At Foodhub, we believe that dining is more than just eating—it's an experience that engages all your senses. Our passionate chefs combine traditional techniques with innovative approaches to create dishes that surprise and delight. Every ingredient is carefully selected from local farms and trusted suppliers to ensure the highest quality and freshness in every meal we serve.
+          </p>
+
+          <p class="section-text">
+            Our commitment extends beyond the kitchen to exceptional service and a warm, welcoming atmosphere. Whether you're celebrating a special occasion or enjoying a casual meal with friends, we strive to make every visit memorable and exceed your expectations at every turn.
+          </p>
+
+          <img src="./assets/images/signature.png" alt="signature" class="signature" width="150">
+
+        </div>
+
+      </section>
+
+      <!--
+        - #SERVICES SECTION
+      -->
+
+      <section class="services" id="services">
+
+        <div class="service-card">
+
+          <p class="card-number">01</p>
+
+          <h3 class="card-heading">We are located in the city center</h3>
+
+        
+          <p class="card-text">
+            Conveniently situated in the heart of downtown, we're easily accessible by public transport and offer nearby parking for your convenience.
+          </p>
+
+        </div>
+
+        <div class="service-card">
+
+          <p class="card-number">02</p>
+
+          <h3 class="card-heading">Fresh ingredients from organic farms</h3>
+
+          <!-- Updated service description -->
+          <p class="card-text">
+            We partner with local organic farms to source the freshest seasonal ingredients, ensuring every dish is packed with natural flavors and nutrients.
+          </p>
+
+        </div>
+
+        <div class="service-card">
+
+          <p class="card-number">03</p>
+
+          <h3 class="card-heading">Own fast delivery. 30 min Maximum</h3>
+
+          <!-- Updated delivery service description -->
+          <p class="card-text">
+            Our dedicated delivery team ensures your favorite dishes arrive hot and fresh within 30 minutes, bringing restaurant quality directly to your door.
+          </p>
+
+        </div>
+
+        <div class="service-card">
+
+          <p class="card-number">04</p>
+
+          <h3 class="card-heading">Professional, experienced chefs</h3>
+
+          <!-- Updated chef description -->
+          <p class="card-text">
+            Our culinary team brings years of international experience and training from renowned culinary institutes to create exceptional dining experiences.
+          </p>
+
+        </div>
+
+        <div class="service-card">
+
+          <p class="card-number">05</p>
+
+          <h3 class="card-heading">The highest standards of service</h3>
+
+          <!-- Updated service standards description -->
+          <p class="card-text">
+            From the moment you walk in until you leave, our attentive staff ensures every detail is perfect, providing personalized service that makes you feel special.
+          </p>
+
+        </div>
+
+      </section>
+
+      <!--
+   <!-- PRODUCT SECTION -->
+<section class="product" id="menu">
+
+  <h2 class="section-title">Most Popular Dishes</h2>
+
+  <p class="section-text">
+    Discover our customer favorites — deliciously crafted meals and drinks made with the freshest ingredients.
+  </p>
+
+  <div class="products-grid">
+
+    <a href="#">
+      <div class="product-card">
+        <div class="img-box">
+          <img src="./assets/images/menu1.jpg" alt="Cappuccino" class="product-img" width="200" loading="lazy">
+        </div>
+        <div class="product-content">
+          <div class="wrapper">
+            <h3 class="product-name">Cappuccino</h3>
+            <p class="product-price"><span class="small">$</span>11</p>
+          </div>
+          <p class="product-text">
+            Rich, smooth, and topped with creamy foam — the perfect cup to start your day.
+          </p>
+          <div class="product-rating">
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <a href="#">
+      <div class="product-card">
+        <div class="img-box">
+          <img src="./assets/images/menu2.jpg" alt="Fresh Salad" class="product-img" width="200" loading="lazy">
+        </div>
+        <div class="product-content">
+          <div class="wrapper">
+            <h3 class="product-name">Fresh Salad</h3>
+            <p class="product-price"><span class="small">$</span>14</p>
+          </div>
+          <p class="product-text">
+            A refreshing mix of greens, veggies, and herbs tossed with our house dressing.
+          </p>
+          <div class="product-rating">
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <a href="#">
+      <div class="product-card">
+        <div class="img-box">
+          <img src="./assets/images/menu3.jpg" alt="Mediterranean Bowl" class="product-img" width="200" loading="lazy">
+          <div class="card-badge green">
+            <ion-icon name="leaf"></ion-icon>
+            <p>Vegan</p>
+          </div>
+        </div>
+        <div class="product-content">
+          <div class="wrapper">
+            <h3 class="product-name">Mediterranean Bowl</h3>
+            <p class="product-price"><span class="small">$</span>9</p>
+          </div>
+          <p class="product-text">
+            A wholesome bowl of grains, fresh veggies, olives, and hummus for a healthy boost.
+          </p>
+          <div class="product-rating">
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <a href="#">
+      <div class="product-card">
+        <div class="img-box">
+          <img src="./assets/images/menu4.jpg" alt="Cheese Burger" class="product-img" width="200" loading="lazy">
+          <div class="card-badge red">
+            <ion-icon name="flame"></ion-icon>
+            <p>Hot</p>
+          </div>
+        </div>
+        <div class="product-content">
+          <div class="wrapper">
+            <h3 class="product-name">Cheese Burger</h3>
+            <p class="product-price"><span class="small">$</span>4</p>
+          </div>
+          <p class="product-text">
+            Juicy grilled patty layered with melted cheese, fresh veggies, and our signature sauce.
+          </p>
+          <div class="product-rating">
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <a href="#">
+      <div class="product-card">
+        <div class="img-box">
+          <img src="./assets/images/menu5.jpg" alt="Crispy Fish Fillet" class="product-img" width="200" loading="lazy">
+        </div>
+        <div class="product-content">
+          <div class="wrapper">
+            <h3 class="product-name">Crispy Fish Fillet</h3>
+            <p class="product-price"><span class="small">$</span>6</p>
+          </div>
+          <p class="product-text">
+            Golden-fried fish fillet served with a side of fresh salad and zesty tartar sauce.
+          </p>
+          <div class="product-rating">
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <a href="#">
+      <div class="product-card">
+        <div class="img-box">
+          <img src="./assets/images/menu2.jpg" alt="Honey Fried Goat Cheese" class="product-img" width="200" loading="lazy">
+        </div>
+        <div class="product-content">
+          <div class="wrapper">
+            <h3 class="product-name">Honey Fried Goat Cheese</h3>
+            <p class="product-price"><span class="small">$</span>14</p>
+          </div>
+          <p class="product-text">
+            Crispy goat cheese drizzled with golden honey, paired with fresh herbs and bread.
+          </p>
+          <div class="product-rating">
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+          </div>
+        </div>
+      </div>
+    </a>
+
+  </div>
+
+  <button class="btn btn-primary btn-icon">
+    <img src="./assets/images/menu.svg" alt="menu icon">
+    Full Menu
+  </button>
+
+</section>
+
+      <!--
+        - #TESTIMONIALS SECTION
+      -->
+
+      <section class="testimonials" id="testimonials">
+
+        <h2 class="section-title">What our customers say?</h2>
+
+        <!-- Updated section description -->
+        <p class="section-text">
+          Read what our valued customers have to say about their dining experiences at Foodhub.
+        </p>
+
+        <div class="testimonials-grid">
+
+          <div class="testimonials-card">
+
+            <h4 class="card-title">Very tasty</h4>
+
+            <div class="testimonials-rating">
+              <ion-icon name="star"></ion-icon>
+              <ion-icon name="star"></ion-icon>
+              <ion-icon name="star"></ion-icon>
+              <ion-icon name="star"></ion-icon>
+              <ion-icon name="star"></ion-icon>
+            </div>
+
+           
+            <p class="testimonials-text">
+              I've been coming to Foodhub for over a year now, and every visit exceeds my expectations. The flavors are incredible, and you can really taste the quality of the fresh ingredients. The staff is always friendly and attentive, making every meal feel special. The atmosphere is perfect for both romantic dinners and casual meals with friends. Highly recommend the salmon gravlax!
+            </p>
+
+            <div class="customer-info">
+              <div class="customer-img-box">
+                <img src="./assets/images/testimonials1.jpg" alt="customer image" class="customer-img" width="100" loading="lazy">
+              </div>
+
+              <h5 class="customer-name">Emma</h5>
+            </div>
+
+          </div>
+
+          <div class="testimonials-card">
+          
+            <h4 class="card-title">I have lunch here every day</h4>
+          
+            <div class="testimonials-rating">
+              <ion-icon name="star"></ion-icon>
+              <ion-icon name="star"></ion-icon>
+              <ion-icon name="star"></ion-icon>
+              <ion-icon name="star"></ion-icon>
+              <ion-icon name="star"></ion-icon>
+            </div>
+          
+          
+            <p class="testimonials-text">
+              As someone who works nearby, Foodhub has become my go-to lunch spot. The variety on the menu means I never get bored, and the quality is consistently excellent. The service is fast without compromising on the food quality, which is perfect for my busy schedule. The prices are reasonable for the portion sizes and quality you get. The crispy fish is my absolute favorite!
+            </p>
+          
+            <div class="customer-info">
+              <div class="customer-img-box">
+                <img src="./assets/images/testimonials2.jpg" alt="customer image" class="customer-img" width="100" loading="lazy">
+              </div>
+          
+              <h5 class="customer-name">Paul</h5>
+            </div>
+          
+          </div>
+
+        </div>
+
+      </section>
+
+    </main>
+
+    <!--
+      - #FOOTER
+    -->
+
+    <footer>
+
+      <div class="footer-wrapper">
+
+        <a href="#">
+          <img src="./assets/images/logo-footer.svg" alt="logo" class="footer-brand" width="130">
+        </a>
+
+        </div>
+
+        <p class="copyright">&copy; Copyright 2025. All Rights Reserved.</p>
+
+      </div>
+
+    </footer>
+
+  </div>
+
+  <!--
+    - custom js link
+  -->
+  <script src="./assets/js/foodhub.js"></script>
+
+  <!--
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
